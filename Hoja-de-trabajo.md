@@ -1,10 +1,12 @@
-# Objetivos
-
+# Objetivos de negocio
+* Crecimiento del 15% anual en la base de clientes durante los próximos 5 años.
+* Reducción del costo total de manejo de incidentes en un 15% en comparación con los competidores más cercanos durante los próximos 5 años.
 
 
 ***
 # Restricciones de negocio
-
+* **El equipo de trabajo no podrá ser de más de 4 personas:** Esta restricción limita el tamaño del equipo de desarrollo y arquitectura, lo que significa que todo el diseño y la implementación deben ser manejables por un equipo pequeño.
+* **El proyecto debe completarse en 16 semanas, con 8 semanas dedicadas al diseño de la arquitectura y 8 semanas al desarrollo de la primera versión de la aplicación:** Esta restricción impone un límite estricto en el tiempo disponible para completar tanto el diseño arquitectónico como el desarrollo inicial.
 
 ***
 # Restricciones de tecnología
@@ -43,6 +45,8 @@
 
 ***
 # Requisitos de calidad
+* **Latencia:** El sistema debe garantizar que toda la información requerida por un gesto en el callcenter, como la vista 360 del usuario y el historial de incidentes, se cargue en menos de 1.5 segundos después de que el usuario proporcione su número de identificación.
+* **Disponibilidad:** El sistema de ABCall debe garantizar una alta disponibilidad en todos los canales de comunicación posibles, ofreciendo un servicio 7x24x365, para asegurar que siempre esté operativo y accesible para los usuarios, incluso en situaciones de emergencia.
 
 ***
 # Backlog de arquitectura
