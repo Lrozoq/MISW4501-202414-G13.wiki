@@ -50,3 +50,4 @@
 
 ***
 # Backlog de arquitectura
+[Tablero Jira Backlog arquitectura](https://proyecto-abcall-grupo13.atlassian.net/jira/software/projects/BARQ/boards/1)
