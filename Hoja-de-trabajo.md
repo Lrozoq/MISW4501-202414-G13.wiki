@@ -13,11 +13,11 @@
 
 **1. Backend de la Aplicación:**
 
-> El backend debe ser desarrollado exclusivamente en _**Python**_ utilizando el framework _**FastAPI **_para la creación de APIs RESTful.
+> El backend debe ser desarrollado exclusivamente en _**Python**_ utilizando el framework _**FastAPI**_ para la creación de APIs RESTful.
 
 **2. Frontend Web:**
 
-> La interfaz web debe ser desarrollada utilizando _**React **_ como biblioteca de JavaScript, acompañada de JavaScript o TypeScript según la preferencia del equipo.
+> La interfaz web debe ser desarrollada utilizando _**React**_ como biblioteca de JavaScript, acompañada de JavaScript o TypeScript según la preferencia del equipo.
 
 **3. Aplicación Móvil:**
 
@@ -37,11 +37,11 @@
 
 **7. Calidad del Código:**
 
-> Para asegurar la calidad del código, se debe utilizar _**Sonar **_para el análisis estático del código, identificando y corrigiendo posibles vulnerabilidades, problemas de calidad, y asegurando adherencia a las mejores prácticas de codificación.
+> Para asegurar la calidad del código, se debe utilizar _**Sonar**_ para el análisis estático del código, identificando y corrigiendo posibles vulnerabilidades, problemas de calidad, y asegurando adherencia a las mejores prácticas de codificación.
 
 **8. Control de Versiones:**
 
-> El sistema de control de versiones a utilizar será Github de forma exclusiva, garantizando la gestión centralizada del código fuente y facilitando la colaboración entre los desarrolladores.
+> El sistema de control de versiones a utilizar será _**Github**_ de forma exclusiva, garantizando la gestión centralizada del código fuente y facilitando la colaboración entre los desarrolladores.
 
 ***
 # Requisitos de calidad
