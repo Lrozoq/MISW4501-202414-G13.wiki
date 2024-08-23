@@ -5,11 +5,11 @@
 # **Frameworks y ambientes**
 ***
 ## Framework para pruebas
-* Cypress.
-* PostMan.
-* Pytest.
-* Cypress.
-* Karma.
+* Cypress
+* PostMan
+* Pytest
+* Cypress
+* Karma
 ## Framework para el componente web, alineado con test e internacionalización
 * React
 * Typescript
