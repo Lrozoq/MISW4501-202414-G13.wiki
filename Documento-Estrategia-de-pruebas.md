@@ -20,7 +20,7 @@
 * FastAPI
 ## Ambiente cloud para backend, herramientas para test
 * Google Cloud Platform (GCP)
-* App Engine
+* Cloud Run
 * Cloud Functions
 * Pub/Sub
 * Cloud Load Balancing
