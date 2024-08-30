@@ -8,7 +8,6 @@
 * Cypress
 * PostMan
 * Pytest
-* Cypress
 * Karma
 ## Framework para el componente web, alineado con test e internacionalización
 * React
