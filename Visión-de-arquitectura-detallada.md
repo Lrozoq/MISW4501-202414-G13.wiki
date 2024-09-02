@@ -7,7 +7,8 @@
 ![Diagrama en blanco - Modelo de contexto (1)](https://github.com/user-attachments/assets/e583ee39-a8f7-4473-a1b4-77e49c85da89)
 
 ## Diagrama de procesos
-![Diagrama en blanco - Diagrama de procesos (1)](https://github.com/user-attachments/assets/66791d5a-8add-462e-9ecb-f0fefc8a7cab)
+![Diagrama en blanco - Diagrama de procesos (2)](https://github.com/user-attachments/assets/1fa61761-540c-4c7f-a7bc-04b9aa13335e)
+
 
 ## Modelo entidad-relación
 ![Diagrama en blanco - Diagrama de procesos](https://github.com/user-attachments/assets/f3d87c34-d61f-40eb-8b6b-87528a94b6a7)
