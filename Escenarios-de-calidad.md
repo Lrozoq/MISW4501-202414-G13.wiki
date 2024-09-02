@@ -34,7 +34,7 @@
 | **Atributo de Calidad** | **Requisito de Calidad** | **Escenario de Calidad** |
 | --- | --- | --- |
 | **Confidencialidad** | **Seguridad de datos** | **Escenario 1: EC11**  <br>**Cuando:** Un agente de ABCall accede a la información de un cliente durante una llamada.  <br>**Dado que:**  El sistema está manejando datos sensibles del cliente, como historial de llamadas y detalles de incidentes.  <br>**Quiero:** Que los datos del cliente se muestren solo al agente autorizado que maneja la llamada actual.  <br>**Para que:** Se mantenga la privacidad del cliente y se evite el acceso no autorizado a la información sensible.  <br>**Esto debe suceder:** en el 100% de los casos. |
-|     |     | **Escenario 2: EC12**  <br>**Cuando:** Un usuario de ABCall intenta acceder a datos sensibles.  <br>**Dado que:** El sistema funciona con normalidad.  <br>**Quiero:** Que el acceso a los datos este restringido a usuarios autenticados y autorizados.  <br>**Para que:** se asegure que solo usuarios autenticados con permisos adecuados puedan acceder a la información.  <br>**Esto debe suceder:**  La validación del token debe completarse el 100% de las veces y en menos de 300 milisegundos antes de que cualquier dato sensible sea mostrado. |
+|     |     | **Escenario 2: EC12**  <br>**Cuando:** Un usuario de ABCall intenta acceder a datos sensibles.  <br>**Dado que:** El sistema funciona con normalidad.  <br>**Quiero:** Que el acceso a los datos este restringido a usuarios autenticados y autorizados.  <br>**Para que:** se asegure que solo usuarios autenticados con permisos adecuados puedan acceder a la información.  <br>**Esto debe suceder:**  La validación del token debe completarse el 100% de las veces. |
 
 ***
 ## Integridad
