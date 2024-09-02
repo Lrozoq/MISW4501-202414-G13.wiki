@@ -16,4 +16,5 @@
 ![Diagrama en blanco - Concurrencia (2)](https://github.com/user-attachments/assets/8e8dc0bb-ed74-46c5-84b6-a2a97c622b75)
 
 ## Diagrama de secuencia
-![Diagrama en blanco - Concurrencia (3)](https://github.com/user-attachments/assets/05886ed8-7a17-428d-9f8f-c02337a7cf50)
+![Diagrama en blanco - Concurrencia (4)](https://github.com/user-attachments/assets/cb348052-865a-4112-8933-d0b82bf37e38)
+
