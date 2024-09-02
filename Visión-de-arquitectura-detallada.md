@@ -2,7 +2,7 @@
 ***
 [Cuaderno de trabajo 3 Diseño con descripción.pdf](https://github.com/user-attachments/files/16832143/Cuaderno.de.trabajo.3.Diseno.pdf)
 
-## Modelo de componentes
+## Modelo de Vista funcional 
 ![Diagrama en blanco - Página 7](https://github.com/user-attachments/assets/d0f687e7-9821-4318-8b4a-0c432f0a7ba2)
 ![Diagrama en blanco - Página 7 (1)](https://github.com/user-attachments/assets/f0561846-3922-4a08-8ff6-e8fa2b6e561b)
 ![Diagrama en blanco - Página 7 (2)](https://github.com/user-attachments/assets/bc110629-9ec7-4215-9036-5bfc77b62c7d)
