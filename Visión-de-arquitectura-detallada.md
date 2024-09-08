@@ -3,11 +3,11 @@
 [Cuaderno de trabajo Diseño.pdf](https://github.com/user-attachments/files/16923164/Cuaderno.de.trabajo.Diseno.pdf)
 
 ## Modelo de Vista funcional 
-![Diagrama en blanco - Página 7](https://github.com/user-attachments/assets/d0f687e7-9821-4318-8b4a-0c432f0a7ba2)
-![Diagrama en blanco - Página 7 (1)](https://github.com/user-attachments/assets/f0561846-3922-4a08-8ff6-e8fa2b6e561b)
-![Diagrama en blanco - Página 7 (2)](https://github.com/user-attachments/assets/bc110629-9ec7-4215-9036-5bfc77b62c7d)
-![Diagrama en blanco - Página 7 (3)](https://github.com/user-attachments/assets/6621e80c-a421-4155-9f98-63291cf80b15)
-![Diagrama en blanco - Página 7 (4)](https://github.com/user-attachments/assets/c5c02440-f69b-41ab-bcfa-58838d173ed5)
+![Diagrama en blanco - Diagrama funcional (3)](https://github.com/user-attachments/assets/1e1a4fb1-d8fc-4b05-bcf1-c385ea07ab9b)
+![Diagrama en blanco - Diagrama funcional (2)](https://github.com/user-attachments/assets/b0584c1b-674b-4aef-8743-2ce1b9ecd927)
+![Diagrama en blanco - Diagrama funcional (1)](https://github.com/user-attachments/assets/c869f08e-50a1-41a2-97bc-da9fa081c82e)
+![Diagrama en blanco - Diagrama funcional](https://github.com/user-attachments/assets/9fbd46e0-261d-44f5-847f-36bc5bc72d28)
+
 
 ## Modelo de despliegue
 ![Diagrama en blanco - Modelo de despliegue](https://github.com/user-attachments/assets/01cbc40a-d60e-465c-9218-a792c3a50db6)
