@@ -10,7 +10,7 @@
 ![Diagrama en blanco - Página 7 (4)](https://github.com/user-attachments/assets/c5c02440-f69b-41ab-bcfa-58838d173ed5)
 
 ## Modelo de despliegue
-![Diagrama en blanco - Modelo de despliegue (1)](https://github.com/user-attachments/assets/1db27fa3-5c14-411a-ba89-f9011c337d87)
+![Diagrama en blanco - Modelo de despliegue](https://github.com/user-attachments/assets/01cbc40a-d60e-465c-9218-a792c3a50db6)
 
 ## Modelo de contexto
 ![Diagrama en blanco - Modelo de contexto (1)](https://github.com/user-attachments/assets/e583ee39-a8f7-4473-a1b4-77e49c85da89)
