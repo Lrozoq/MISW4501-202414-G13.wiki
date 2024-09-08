@@ -1,6 +1,6 @@
 # **Estrategia de pruebas**
 ***
-[Documento estrategia de pruebas](https://github.com/user-attachments/files/16913543/Estrategia.de.pruebas.pdf)
+[Documento estrategia de pruebas](https://github.com/user-attachments/files/16923026/Estrategia.de.pruebas.pdf)
 
 # **Frameworks y ambientes**
 ***
