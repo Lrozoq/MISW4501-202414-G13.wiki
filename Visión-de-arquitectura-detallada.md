@@ -23,10 +23,12 @@
 ![Diagrama en blanco - Diagrama de procesos](https://github.com/user-attachments/assets/f3d87c34-d61f-40eb-8b6b-87528a94b6a7)
 
 ## Diagrama de concurrencia general
-![Diagrama en blanco - Concurrencia (5)](https://github.com/user-attachments/assets/25c1c713-355e-4e6f-b715-4854a237bb81)
+![Diagrama en blanco - Concurrencia (7)](https://github.com/user-attachments/assets/09183118-f785-4b5b-a840-9fc54eda68b7)
 
 ## Diagrama concurrencia - Detalle
+![Diagrama en blanco - Concurrencia (4)](https://github.com/user-attachments/assets/d487ce48-ce6e-468b-a0f1-ef904d5fcc65)
 
 ## Diagrama de secuencia
-![Diagrama en blanco - Concurrencia (6)](https://github.com/user-attachments/assets/a0e2898e-7708-48db-8a2b-187def4fd1c7)
+![Diagrama en blanco - Concurrencia (6)](https://github.com/user-attachments/assets/9aecb7e4-26e9-4400-a758-31210df8d491)
+
 
