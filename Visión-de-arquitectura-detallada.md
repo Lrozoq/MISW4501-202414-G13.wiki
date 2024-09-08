@@ -1,6 +1,6 @@
 # Visión de arquitectura detallada
 ***
-[Cuaderno de trabajo 3 Diseño con descripción.pdf](https://github.com/user-attachments/files/16832143/Cuaderno.de.trabajo.3.Diseno.pdf)
+[Cuaderno de trabajo Diseño.pdf](https://github.com/user-attachments/files/16923164/Cuaderno.de.trabajo.Diseno.pdf)
 
 ## Modelo de Vista funcional 
 ![Diagrama en blanco - Página 7](https://github.com/user-attachments/assets/d0f687e7-9821-4318-8b4a-0c432f0a7ba2)
