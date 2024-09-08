@@ -10,7 +10,7 @@
 ![Diagrama en blanco - Página 7 (4)](https://github.com/user-attachments/assets/c5c02440-f69b-41ab-bcfa-58838d173ed5)
 
 ## Modelo de despliegue
-![Diagrama en blanco - Modelo de despliegue](https://github.com/user-attachments/assets/bb6943b7-2251-4f74-b7ee-cd1ac99442d5)
+![Diagrama en blanco - Modelo de despliegue (1)](https://github.com/user-attachments/assets/1db27fa3-5c14-411a-ba89-f9011c337d87)
 
 ## Modelo de contexto
 ![Diagrama en blanco - Modelo de contexto (1)](https://github.com/user-attachments/assets/e583ee39-a8f7-4473-a1b4-77e49c85da89)
@@ -23,8 +23,10 @@
 ![Diagrama en blanco - Diagrama de procesos](https://github.com/user-attachments/assets/f3d87c34-d61f-40eb-8b6b-87528a94b6a7)
 
 ## Diagrama de concurrencia general
-![Diagrama en blanco - Concurrencia (2)](https://github.com/user-attachments/assets/8e8dc0bb-ed74-46c5-84b6-a2a97c622b75)
+![Diagrama en blanco - Concurrencia (5)](https://github.com/user-attachments/assets/25c1c713-355e-4e6f-b715-4854a237bb81)
+
+## Diagrama concurrencia - Detalle
 
 ## Diagrama de secuencia
-![Diagrama en blanco - Concurrencia (4)](https://github.com/user-attachments/assets/cb348052-865a-4112-8933-d0b82bf37e38)
+![Diagrama en blanco - Concurrencia (6)](https://github.com/user-attachments/assets/a0e2898e-7708-48db-8a2b-187def4fd1c7)
 
