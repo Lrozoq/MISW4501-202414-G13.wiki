@@ -16,11 +16,19 @@
 ![Diagrama en blanco - Modelo de contexto (1)](https://github.com/user-attachments/assets/e583ee39-a8f7-4473-a1b4-77e49c85da89)
 
 ## Diagrama de procesos
-![Diagrama en blanco - Diagrama de procesos (2)](https://github.com/user-attachments/assets/1fa61761-540c-4c7f-a7bc-04b9aa13335e)
-
+![Diagrama en blanco - Diagrama de procesos (6)](https://github.com/user-attachments/assets/775e50f1-ee45-4ee2-90e0-f2ce7415c6e1)
+![Diagrama en blanco - Diagrama de procesos (7)](https://github.com/user-attachments/assets/fbc0edf6-0cc6-45d9-b40b-02d624d0a4aa)
 
 ## Modelo entidad-relación
-![Diagrama en blanco - Diagrama de procesos](https://github.com/user-attachments/assets/f3d87c34-d61f-40eb-8b6b-87528a94b6a7)
+### Usuarios
+![Diagrama en blanco - Diagrama de procesos (9)](https://github.com/user-attachments/assets/6909b9f8-f72b-4edf-af34-0fcb9c770d84)
+
+### Incidentes
+![Diagrama en blanco - Diagrama de procesos (11)](https://github.com/user-attachments/assets/5241b9ba-1692-4cea-8777-29083f4144ad)
+
+
+### Facturacion
+![Diagrama en blanco - Diagrama de procesos (10)](https://github.com/user-attachments/assets/d5a1f9bb-99e4-4b88-9d45-ddb2c8767e06)
 
 ## Diagrama de concurrencia general
 ![Diagrama en blanco - Concurrencia (7)](https://github.com/user-attachments/assets/09183118-f785-4b5b-a840-9fc54eda68b7)
