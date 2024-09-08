@@ -1,5 +1,5 @@
 ## Experimento 1
-[Cuaderno de trabajo 3 Diseño.pdf](https://github.com/user-attachments/files/16832158/Cuaderno.de.trabajo.3.Diseno.pdf)
+[Diseño de experimiento disponibilidad - Semana 5.pdf](https://github.com/user-attachments/files/16923162/Diseno.de.experimiento.disponibilidad.-.Semana.5.pdf)
 
 ## Experimento 2
-[Diseño de experimiento escalabilidad - Semana 4.pdf](https://github.com/user-attachments/files/16832156/Diseno.de.experimiento.escalabilidad.-.Semana.4.pdf)
+[Diseño de experimiento latencia - Semana 5.pdf](https://github.com/user-attachments/files/16923163/Diseno.de.experimiento.latencia.-.Semana.5.pdf)
