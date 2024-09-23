@@ -3,3 +3,7 @@
 
 ## Experimento 2
 [Diseño de experimiento latencia - Semana 5.pdf](https://github.com/user-attachments/files/16923163/Diseno.de.experimiento.latencia.-.Semana.5.pdf)
+
+## Análisis y Resultados de los experimentos
+[Análisis y Resultados de los experimentos.pdf](https://github.com/user-attachments/files/17092360/Analisis.y.Resultados.de.los.experimentos.pdf)
+
