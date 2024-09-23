@@ -8,11 +8,16 @@ _**Este sprint se centra en proporcionar al agente las herramientas esenciales p
 
 |Historia de Usuario | Justificación | Enlace|
 |-- | -- | --|
-|Crear incidente | Permite al agente registrar nuevos incidentes. |  |
-|Editar incidente | Facilita la actualización de información sobre incidentes existentes. |  |
-|Eliminar incidente | Permite dar de baja incidentes que ya han sido resueltos o que son duplicados. |  |
-|Registrar problemas comunes | Agiliza el proceso de registro de incidentes recurrentes. |  |
-|Consultar problemas comunes | Permite al agente buscar soluciones a problemas comunes. |  |
+|Crear cliente | Permite al agente registrar nuevos incidentes. | https://proyecto-abcall-grupo13.atlassian.net/browse/BA-12?atlOrigin=eyJpIjoiNmZjOTY0ZmM2MGFlNGQ2ZmJmYzgwMzE5ZmYzYzc3NTkiLCJwIjoiaiJ9 |
+|Sincronizar usuario | Facilita la actualización de información sobre incidentes existentes. | https://proyecto-abcall-grupo13.atlassian.net/browse/BA-19?atlOrigin=eyJpIjoiZjU1NDc0NzhiMDNjNDgwOGJmZDhhMDYwMDE1ZjZiYWIiLCJwIjoiaiJ9 |
+|Crear incidente | Permite dar de baja incidentes que ya han sido resueltos o que son duplicados. | https://proyecto-abcall-grupo13.atlassian.net/browse/BA-8?atlOrigin=eyJpIjoiMjI0N2RhZDljZWQ0NGNhMjlkODMwM2YxYWQzZmYyODciLCJwIjoiaiJ9 |
+|Login del cliente| Agiliza el proceso de registro de incidentes recurrentes. | https://proyecto-abcall-grupo13.atlassian.net/browse/BA-29?atlOrigin=eyJpIjoiN2I5NWFhY2E4NzI3NGRkNmI0ZjA4MmQ0OTEwOTg0OTUiLCJwIjoiaiJ9 |
+|Crear agente | Permite al agente buscar soluciones a problemas comunes. | https://proyecto-abcall-grupo13.atlassian.net/browse/BA-32?atlOrigin=eyJpIjoiYjkwYjRkN2FkYzBmNDEyNGEwYWJhZTA2MTJmNjRlYjEiLCJwIjoiaiJ9 |
+|Autorización y Autenticación||https://proyecto-abcall-grupo13.atlassian.net/browse/BA-30?atlOrigin=eyJpIjoiMDBkZTNiYzIwNWRmNGQxNWJiODM3ZGQyODAxMjAzY2MiLCJwIjoiaiJ9|
+|Consultar usuario||https://proyecto-abcall-grupo13.atlassian.net/browse/BA-16?atlOrigin=eyJpIjoiMzY4MzM3MGIxMGYzNDNjODg0YWU5MzI5MzhhOWQyODIiLCJwIjoiaiJ9|
+|Consultar Incidente||https://proyecto-abcall-grupo13.atlassian.net/browse/BA-11?atlOrigin=eyJpIjoiZGM3YWE4NzliNjNjNDM4MDliNWFjZThiYzkyNThhNDAiLCJwIjoiaiJ9|
+|Consultar cliente||https://proyecto-abcall-grupo13.atlassian.net/browse/BA-15?atlOrigin=eyJpIjoiODZkMWJhMmI3MmJlNDY0YmJhN2NlMmExNmNiZDhhMTgiLCJwIjoiaiJ9|
+
 
 # Sprint 2: Gestión de Usuarios y Automatización Inicial
 
