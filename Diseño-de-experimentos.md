@@ -9,3 +9,4 @@
 
 ### Evidencias
 [Archivo de JMeter](https://github.com/Lrozoq/MISW4501-202414-G13/blob/main/Incidents_experiment.jmx)
+[Datos cargados](https://github.com/user-attachments/files/17092861/incidents.csv)
