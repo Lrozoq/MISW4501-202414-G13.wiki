@@ -7,3 +7,5 @@
 ## Análisis y Resultados de los experimentos
 [Análisis y Resultados de los experimentos.pdf](https://github.com/user-attachments/files/17092360/Analisis.y.Resultados.de.los.experimentos.pdf)
 
+### Evidencias
+[Archivo de JMeter](https://github.com/Lrozoq/MISW4501-202414-G13/blob/main/Incidents_experiment.jmx)
