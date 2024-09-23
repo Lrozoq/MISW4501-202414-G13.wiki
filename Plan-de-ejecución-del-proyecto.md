@@ -19,17 +19,5 @@ _**Este sprint se centra en proporcionar al agente las herramientas esenciales p
 |Consultar cliente|Permite saber los datos básicos del cliente.|https://proyecto-abcall-grupo13.atlassian.net/browse/BA-15?atlOrigin=eyJpIjoiODZkMWJhMmI3MmJlNDY0YmJhN2NlMmExNmNiZDhhMTgiLCJwIjoiaiJ9|
 
 
-# Sprint 2: Gestión de Usuarios y Automatización Inicial
 
-## Justificación: 
-
-_**Este sprint se centra en la gestión de usuarios y la introducción de algunas automatizaciones para mejorar la eficiencia del proceso.**_
-
-|Historia de Usuario | Justificación | Enlace|
-|-- | -- | --|
-|Crear usuario | Permite dar de alta nuevos usuarios en el sistema. |  |
-|Consultar usuario | Facilita la búsqueda de información sobre usuarios específicos. |  |
-|Editar usuario | Permite actualizar la información de los usuarios. |  |
-|Eliminar usuario | Permite dar de baja usuarios que ya no son activos. |  |
-|Generar escalamiento | Automatiza el proceso de escalamiento de incidentes cuando sea necesario.| |
 
