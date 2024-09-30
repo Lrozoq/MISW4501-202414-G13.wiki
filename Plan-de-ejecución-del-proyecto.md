@@ -6,17 +6,22 @@
 
 _**Este sprint se centra en proporcionar al agente las herramientas esenciales para registrar y gestionar incidentes básicos. Se priorizan las funcionalidades que directamente impactan su día a día y establecen la base para los siguientes sprints.**_
 
-|Historia de Usuario | Justificación | Enlace|
-|-- | -- | --|
-|Crear cliente | Permite a los clientes registrarse y seleccionar un plan de pago | https://proyecto-abcall-grupo13.atlassian.net/browse/BA-12?atlOrigin=eyJpIjoiNmZjOTY0ZmM2MGFlNGQ2ZmJmYzgwMzE5ZmYzYzc3NTkiLCJwIjoiaiJ9 |
-|Sincronizar usuario | Facilita la actualización de la base de usuarios de los clientes. | https://proyecto-abcall-grupo13.atlassian.net/browse/BA-19?atlOrigin=eyJpIjoiZjU1NDc0NzhiMDNjNDgwOGJmZDhhMDYwMDE1ZjZiYWIiLCJwIjoiaiJ9 |
-|Crear incidente | Permite generar un nuevo incidente asociado a un usuario. | https://proyecto-abcall-grupo13.atlassian.net/browse/BA-8?atlOrigin=eyJpIjoiMjI0N2RhZDljZWQ0NGNhMjlkODMwM2YxYWQzZmYyODciLCJwIjoiaiJ9 |
-|Login del cliente| Permite que el cliente pueda ingresar a la plataforma. | https://proyecto-abcall-grupo13.atlassian.net/browse/BA-29?atlOrigin=eyJpIjoiN2I5NWFhY2E4NzI3NGRkNmI0ZjA4MmQ0OTEwOTg0OTUiLCJwIjoiaiJ9 |
-|Crear agente | Permite registrar un nuevo agente para que pueda atender los incidentes de los usuarios | https://proyecto-abcall-grupo13.atlassian.net/browse/BA-32?atlOrigin=eyJpIjoiYjkwYjRkN2FkYzBmNDEyNGEwYWJhZTA2MTJmNjRlYjEiLCJwIjoiaiJ9 |
-|Autorización y Autenticación| Permite que los clientes tengan acceso únicamente a su información. |https://proyecto-abcall-grupo13.atlassian.net/browse/BA-30?atlOrigin=eyJpIjoiMDBkZTNiYzIwNWRmNGQxNWJiODM3ZGQyODAxMjAzY2MiLCJwIjoiaiJ9|
-|Consultar usuario|Permite consultar el histórico de incidentes asociados a un usuario con el fin de brindarle una mejor atención.|https://proyecto-abcall-grupo13.atlassian.net/browse/BA-16?atlOrigin=eyJpIjoiMzY4MzM3MGIxMGYzNDNjODg0YWU5MzI5MzhhOWQyODIiLCJwIjoiaiJ9|
-|Consultar Incidente|Permite consultar el estado de un incidente.|https://proyecto-abcall-grupo13.atlassian.net/browse/BA-11?atlOrigin=eyJpIjoiZGM3YWE4NzliNjNjNDM4MDliNWFjZThiYzkyNThhNDAiLCJwIjoiaiJ9|
-|Consultar cliente|Permite saber los datos básicos del cliente.|https://proyecto-abcall-grupo13.atlassian.net/browse/BA-15?atlOrigin=eyJpIjoiODZkMWJhMmI3MmJlNDY0YmJhN2NlMmExNmNiZDhhMTgiLCJwIjoiaiJ9|
+| Historia de Usuario | Justificación | Enlace |
+|-- | -- | -- |
+| Crear cliente | Permite a los clientes registrarse y seleccionar un plan de pago | [BA-12](https://proyecto-abcall-grupo13.atlassian.net/jira/software/projects/BA/boards/2/backlog?epics=visible&selectedIssue=BA-12) |
+| Crear incidente | Permite generar un nuevo incidente asociado a un usuario. | [BA-8](https://proyecto-abcall-grupo13.atlassian.net/jira/software/projects/BA/boards/2/backlog?epics=visible&selectedIssue=BA-8) |
+| Editar incidente | Facilita la modificación de incidentes existentes por parte del usuario o agente. | [BA-9](https://proyecto-abcall-grupo13.atlassian.net/jira/software/projects/BA/boards/2/backlog?epics=visible&selectedIssue=BA-9) |
+| Autorización y Autenticación | Permite que los clientes tengan acceso únicamente a su información. | [BA-30](https://proyecto-abcall-grupo13.atlassian.net/jira/software/projects/BA/boards/2/backlog?epics=visible&selectedIssue=BA-30) |
+| Consultar incidentes | Permite a los usuarios y agentes revisar todos los incidentes registrados. | [BA-38](https://proyecto-abcall-grupo13.atlassian.net/jira/software/projects/BA/boards/2/backlog?epics=visible&selectedIssue=BA-38) |
+| Consultar detalle Incidente | Brinda información detallada sobre un incidente específico. | [BA-11](https://proyecto-abcall-grupo13.atlassian.net/jira/software/projects/BA/boards/2/backlog?epics=visible&selectedIssue=BA-11) |
+| Consultar tablero de control | Proporciona una vista general de todos los incidentes y estadísticas clave. | [BA-20](https://proyecto-abcall-grupo13.atlassian.net/jira/software/projects/BA/boards/2/backlog?epics=visible&selectedIssue=BA-20) |
+| Crear Indicador total incidentes | Ayuda a visualizar el número total de incidentes registrados. | [BA-44](https://proyecto-abcall-grupo13.atlassian.net/jira/software/projects/BA/boards/2/backlog?epics=visible&selectedIssue=BA-44) |
+| Crear indicador total facturado | Muestra el total facturado en función de los incidentes atendidos. | [BA-45](https://proyecto-abcall-grupo13.atlassian.net/jira/software/projects/BA/boards/2/backlog?epics=visible&selectedIssue=BA-45) |
+| Crear gráfico incidentes por año | Visualiza la cantidad de incidentes por año para analizar tendencias. | [BA-46](https://proyecto-abcall-grupo13.atlassian.net/jira/software/projects/BA/boards/2/backlog?epics=visible&selectedIssue=BA-46) |
+| Crear gráfico incidentes resueltos por mes del año | Ayuda a medir el rendimiento resolviendo incidentes mensualmente. | [BA-47](https://proyecto-abcall-grupo13.atlassian.net/jira/software/projects/BA/boards/2/backlog?epics=visible&selectedIssue=BA-47) |
+| Crear gráfico categorías | Proporciona una visualización de incidentes categorizados. | [BA-48](https://proyecto-abcall-grupo13.atlassian.net/jira/software/projects/BA/boards/2/backlog?epics=visible&selectedIssue=BA-48) |
+| Crear gráfico de prioridades | Permite visualizar la distribución de los incidentes según su prioridad. | [BA-49](https://proyecto-abcall-grupo13.atlassian.net/jira/software/projects/BA/boards/2/backlog?epics=visible&selectedIssue=BA-49) |
+
 
 
 
