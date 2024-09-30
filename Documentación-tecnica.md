@@ -1,3 +1,3 @@
 ## Documentación técnica interfaz web
 
-[Modelos.de.Arquitectura.pdf](https://github.com/user-attachments/files/17182873/Modelos.de.Arquitectura.pdf)
+[Documentación tecnica.pdf](https://github.com/user-attachments/files/17182948/Documentacion.tecnica.pdf)
