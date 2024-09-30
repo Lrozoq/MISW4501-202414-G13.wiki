@@ -19,6 +19,10 @@
 ## Diagrama de procesos
 ![Diagrama en blanco - Diagrama de procesos (6)](https://github.com/user-attachments/assets/775e50f1-ee45-4ee2-90e0-f2ce7415c6e1)
 ![Diagrama en blanco - Diagrama de procesos (7)](https://github.com/user-attachments/assets/fbc0edf6-0cc6-45d9-b40b-02d624d0a4aa)
+![image](https://github.com/user-attachments/assets/9e49a3c0-447f-4d24-b282-920a034fd0ad)
+![image](https://github.com/user-attachments/assets/cd796f3b-3b54-4723-8066-afece807a5e7)
+![image](https://github.com/user-attachments/assets/803d26bd-2e67-4f15-95ef-61e93ba477be)
+
 
 ## Modelo entidad-relación
 ### Usuarios
