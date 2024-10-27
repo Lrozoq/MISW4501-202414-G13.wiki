@@ -26,13 +26,15 @@
 
 ## Modelo entidad-relación
 ### Usuarios
-![Diagrama en blanco - Diagrama de procesos (12)](https://github.com/user-attachments/assets/54d06058-aaa0-4f61-b780-0351df6d7596)
+![Diagrama en blanco - Diagrama de procesos (18)](https://github.com/user-attachments/assets/db80e467-c834-4d3c-9d6e-2d2b38a8613c)
+
 
 ### Incidentes
-![Diagrama en blanco - Diagrama de procesos (13)](https://github.com/user-attachments/assets/ac288dd2-3642-4e17-bed0-0eb73e66949c)
+![Diagrama en blanco - Diagrama de procesos (16)](https://github.com/user-attachments/assets/c9b5c120-9922-4c38-80c7-62f41b1f2bb3)
 
 ### Facturación
-![Diagrama en blanco - Diagrama de procesos (10)](https://github.com/user-attachments/assets/d5a1f9bb-99e4-4b88-9d45-ddb2c8767e06)
+![Diagrama en blanco - Diagrama de procesos (19)](https://github.com/user-attachments/assets/6bf22921-12e3-48cc-8b2e-67ddc876af14)
+
 
 ## Diagrama de concurrencia general
 ![Diagrama en blanco - Concurrencia (7)](https://github.com/user-attachments/assets/09183118-f785-4b5b-a840-9fc54eda68b7)
